@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Aimrika — Etalonis, the Simulation Environment for Physical AI</title>
-<meta name="description" content="Aimrika builds Etalonis — the simulation environment and digital-twin sandbox where the physical AI of tomorrow's robots is developed, tested, and validated at scale before it operates in the real world." />
+<meta name="description" content="Aimrika builds Etalonis — the simulation environment and digital-twin sandbox where the physical AI of tomorrow's robots is developed, tested, and validated at scale before it operates in the real world. Simulate. Validate. Deploy." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="stylesheet" href="styles.css" />
 <style>
@@ -52,7 +52,7 @@
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow reveal"><span class="dot"></span> Physical AI · simulation &amp; digital twins</span>
+    <span class="eyebrow reveal"><span class="dot"></span> Simulate · Validate · Deploy</span>
     <h1 class="reveal">We build the AI that trains <span class="grad">physical AI</span>.</h1>
     <p class="lede reveal">Aimrika builds <strong>Etalonis</strong> — the <strong>simulation environment</strong>, a sandbox for the <strong>digital twins</strong> of tomorrow's robots, where autonomous AI is <em>developed, tested, and validated at scale</em> before it ever operates in the real world. Etalonis is the flagship. Trusted autonomy is the product.</p>
     <div class="btn-row reveal">
@@ -111,7 +111,7 @@
       <div class="label">Etalonis · what it actually produces</div>
       <h2>Three things, in sequence — not just a simulator.</h2>
       <p>Etalonis doesn't stop at running a scenario. It produces the environment, the proof, and the
-      certified thing you actually run in the field — in that order, every time.</p>
+      validated software you actually run in the field — in that order, every time.</p>
     </div>
     <div class="cards">
       <div class="card reveal">
@@ -123,9 +123,10 @@
       </div>
       <div class="card reveal">
         <div class="role">02 · Proof</div>
-        <h3>Certified software + the AI compute module</h3>
-        <p>Etalonis doesn't just grade a run — it produces the validated, deployment-ready software and
-        the certified edge-AI hardware module that runs it, unchanged, on the real machine.</p>
+        <h3>Validated software + a proven hardware configuration</h3>
+        <p>Etalonis doesn't just grade a run — it produces validated, deployment-ready software and
+        tells you exactly which edge-AI hardware configuration to run it on, benchmarked and ready to
+        deploy unchanged on the real machine.</p>
       </div>
       <div class="card reveal">
         <div class="role">03 · Product</div>
@@ -163,38 +164,14 @@
         </tbody>
       </table>
     </div>
-    <div class="split" style="margin-top:56px">
-      <div class="reveal">
-        <div class="label">One example among several · aviation</div>
-        <h3>One licence. A thousand flights. Months, not minutes.</h3>
-        <p style="color:var(--muted);margin-top:16px">Under EU drone regulation (2019/947), a drone
-        over 25kg — or flying beyond visual line of sight, above 120m, or over people — leaves the
-        lightly-regulated "Open" category and needs a full risk assessment (SORA) and, at the top end,
-        an EASA Design Verification Report or Type Certificate: a process comparable in scope to
-        certifying a manned aircraft.</p>
-        <p style="color:var(--muted);margin-top:12px">Getting an autonomous system to operate
-        reliably — and safely alongside other autonomous systems, not just in isolation — plausibly
-        needs on the order of <strong>a thousand times more validation iterations</strong> than a human
-        operator would ever need. Flying a real 25kg+ drone a thousand times to prove one software
-        change isn't just slow: for most operators, it isn't legally possible before the first flight
-        has even cleared its own paperwork.</p>
-        <ul>
-          <li><strong>Simulation isn't an optimisation of this process — it's the only way through
-          it.</strong> Etalonis runs the equivalent of a thousand real flights, across weather, failure
-          modes and multi-agent interactions, inside a digital twin, in minutes.</li>
-          <li><strong>The compliance evidence is a by-product, not a separate task.</strong> A
-          validation run inside Etalonis generates exactly the evidence a SORA or Design Verification
-          submission asks for.</li>
-        </ul>
-      </div>
-      <div class="etalon-viz reveal">
-        <div class="row"><span>// regulatory reality</span><span>SORA / Type Cert</span></div>
-        <div class="row"><span>real flights needed</span><span>~1,000×</span></div>
-        <div class="row"><span>one physical flight</span><span>hours – days</span></div>
-        <div class="row"><span>1,000 runs in Etalonis</span><span class="ok">minutes – hours</span></div>
-        <div class="row"><span>compliance evidence</span><span class="ok">generated automatically</span></div>
-        <div class="row"><span>verdict</span><span class="ok">validated, before the first real flight</span></div>
-      </div>
+    <div class="reveal" style="margin-top:48px;max-width:760px">
+      <div class="label">One example among several · aviation</div>
+      <p style="color:var(--muted);margin-top:12px">The same logic applies in aviation. Under EU drone
+      regulation (2019/947), a drone over 25&nbsp;kg, or one flying beyond visual line of sight, above
+      120&nbsp;m or over people, needs a full risk assessment (SORA) and, at the top end, an EASA design
+      verification. Proving a single software change by flying a real aircraft many times over is slow,
+      and often not permitted before the first flight is cleared. Etalonis is designed to run those
+      iterations in a digital twin first and to record the evidence as it goes.</p>
     </div>
   </div>
 </section>
@@ -332,12 +309,11 @@
         </ul>
       </div>
       <div class="etalon-viz reveal">
-        <div class="row"><span>// validation run</span><span class="ok">PASS</span></div>
-        <div class="row"><span>etalon · track error</span><span>1.00×</span></div>
-        <div class="row"><span>agent · track error</span><span class="ok">0.94×</span></div>
-        <div class="row"><span>degraded-sensor recovery</span><span class="ok">✓</span></div>
-        <div class="row"><span>host-to-device gap</span><span>measured</span></div>
-        <div class="row"><span>reproducible</span><span class="ok">100 / 100</span></div>
+        <div class="row"><span>// validation run</span><span></span></div>
+        <div class="row"><span>vessel detector · mAP50</span><span class="ok">0.947</span></div>
+        <div class="row"><span>DeepStream inference</span><span class="ok">63.7 FPS</span></div>
+        <div class="row"><span>end-to-end (Jetson Orin Nano)</span><span class="ok">39.9 FPS</span></div>
+        <div class="row"><span>ladder rungs regression-locked</span><span class="ok">4 / 5</span></div>
         <div class="row"><span>verdict</span><span class="ok">validated</span></div>
       </div>
     </div>
@@ -366,7 +342,7 @@
     <div class="section-head reveal">
       <div class="label">Team</div>
       <h2>A growing team of IT and AI specialists.</h2>
-      <p>Aimrika is building a five-person technical team around the founder. These are the roles we are building out.</p>
+      <p>Aimrika is building a five-person technical team, including the founder. These are the roles we are building out.</p>
     </div>
     <div class="table-card reveal">
       <table>
